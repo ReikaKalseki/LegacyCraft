@@ -41,7 +41,7 @@ import net.minecraftforge.common.MinecraftForge;
 
 import Reika.DragonAPI.DragonAPICore;
 import Reika.DragonAPI.DragonOptions;
-import Reika.DragonAPI.Auxiliary.Trackers.CommandableUpdateChecker;
+import Reika.DragonAPI.Auxiliary.Trackers.VersionComparisonSystem;
 import Reika.DragonAPI.Auxiliary.Trackers.PlayerHandler;
 import Reika.DragonAPI.Base.DragonAPIMod;
 import Reika.DragonAPI.Base.DragonAPIMod.LoadProfiler.LoadPhase;
@@ -296,7 +296,7 @@ public class LegacyCraft extends DragonAPIMod {
 
 	@Override
 	public String getUpdateCheckURL() {
-		return CommandableUpdateChecker.reikaURL;
+		return VersionComparisonSystem.reikaURL;
 	}
 
 	@Override
